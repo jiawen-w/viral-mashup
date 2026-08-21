@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# 素材库和跑出来的中间产物是用户自己的数据，不进仓库
+assets/*
+!assets/.gitkeep
+work/
+.feature_cache.json
