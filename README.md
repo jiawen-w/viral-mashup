@@ -1,3 +1,5 @@
+> 本项目已整合到 [ai-video-tools](https://github.com/jiawen-w/ai-video-tools/tree/main/viral-mashup)。新版请从该仓库获取，本仓库已归档保留原有版本。
+
 # 🎬 viral_mashup — 抄爆款自动剪辑
 
 给一条参考视频（爆款/你自己剪过的成片）+ 一个你自己的素材库，本地自动完成拆镜头、匹配素材、配音、出剪映草稿，产出一份可以直接在剪映里打开精修的草稿，不用一帧一帧手动对时间轴。
